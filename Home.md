@@ -13,7 +13,7 @@
 
 > 아래는 구현한 helloworld 소스코드를 eclipse 내에서 만든 저장소에 추가하는 과정
 
-3. 프로젝트 우클릭 - Team - Add to Index
+3. 프로젝트 우클릭 - Team - Add to Index - Remote name을 "origin"
 
 > commit : local pc의 저장소에 변경된 내용을 반영하는 과정 / local의 저장소에 소스코드를 저장하는 과정
 4. 프로젝트 우클릭 - Team - Commit
