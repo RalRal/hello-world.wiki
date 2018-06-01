@@ -10,13 +10,14 @@
 
 2. (eclipse) 프로젝트 위에 커서 올린 뒤 오른쪽 클릭 - Team - Share project - "Use or create repository in parent folder of project" 체크 - 원하는 프로젝트 클릭 - 아래의 "Create Repository" 클릭 - Finish
 
-> (구현한 helloworld 소스코드를 eclipse 내에서 만든 저장소에 추가하는 과정)
+> 아래는 구현한 helloworld 소스코드를 eclipse 내에서 만든 저장소에 추가하는 과정
 
 3. 프로젝트 우클릭 - Team - Add to Index
 
 4. 프로젝트 우클릭 - Team - Commit
+> commit : local pc의 저장소에 변경된 내용을 반영하는 과정 / local의 저장소에 소스코드를 저장하는 과정
 
+5. 아래의 Master 창에서 오른쪽에 있는 "Commit Message"에 "initial commit"이라 입력 후  commit을 클릭한다.
 
-- commit : local pc의 저장소에 변경된 내용을 반영하는 과정
-- local의 저장소에 소스코드를 저장하는 과정
--
+6.
+
