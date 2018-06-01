@@ -13,7 +13,7 @@
 
 > 아래는 구현한 helloworld 소스코드를 eclipse 내에서 만든 저장소에 추가하는 과정
 
-3. 프로젝트 우클릭 - Team - Add to Index - Remote name을 "origin"
+3. 프로젝트 우클릭 - Team - Add to Index - Remote name을 "origin" / URL에 내 GIthub 저장소 주소 넣기 (https://github.com/RalRal/hello-world) / Authentication 에 내 github 아이디와 비밀번호 넣기
 
 > commit : local pc의 저장소에 변경된 내용을 반영하는 과정 / local의 저장소에 소스코드를 저장하는 과정
 4. 프로젝트 우클릭 - Team - Commit
