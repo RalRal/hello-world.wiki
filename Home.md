@@ -5,8 +5,17 @@
 - JDK EE는 웹 어플리케이션 개발과 관련된 기능을 가지고 있음(더 묵직)
 
 ### Github관련 (eclipse에서 github에 올라갈 저장소 만들고 github의 저장소와 연결하는과정)
+
 1. Github에 저장소 만들기
-2.(eclipse) 프로젝트 위에 커서 올린 뒤 오른쪽 클릭 - Team - Share project - "Use or create repository in parent folder of project" 체크
+
+2. (eclipse) 프로젝트 위에 커서 올린 뒤 오른쪽 클릭 - Team - Share project - "Use or create repository in parent folder of project" 체크 - 원하는 프로젝트 클릭 - 아래의 "Create Repository" 클릭 - Finish
+
+> (구현한 helloworld 소스코드를 eclipse 내에서 만든 저장소에 추가하는 과정)
+
+3. 프로젝트 우클릭 - Team - Add to Index
+
+4. 프로젝트 우클릭 - Team - Commit
+
 
 - commit : local pc의 저장소에 변경된 내용을 반영하는 과정
 - local의 저장소에 소스코드를 저장하는 과정
